@@ -1,0 +1,40 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.wrapper {
+    margin: auto;
+    padding: 10px 15px;
+    height: 300px;
+    width: 600px;
+    border: 15px solid;
+    border-image: url('https://files.catbox.moe/wrn5k0.png') 8 fill round;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 35px;
+}
+
+.left,
+.right {
+    height: 100%;
+}
+
+.intro {
+    height: 100%;
+    overflow: scroll;
+    overflow-wrap: break-word;
+    text-align: justify;
+    font-size: 30px;
+    text-align: justify;
+    scrollbar-width: none;
+}
+
+img.cressi {
+    height: 100%;
+}
