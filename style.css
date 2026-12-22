@@ -31,7 +31,6 @@ body {
     overflow-wrap: break-word;
     font-size: 30px;
     text-align: justify;
-    scrollbar-width: none;
 }
 
 ::-webkit-scrollbar {
