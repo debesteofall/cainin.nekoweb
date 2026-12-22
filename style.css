@@ -29,12 +29,11 @@ body {
     height: 100%;
     overflow: scroll;
     overflow-wrap: break-word;
-    text-align: justify;
     font-size: 30px;
     text-align: justify;
     scrollbar-width: none;
 }
 
-img.cressi {
+.cressi {
     height: 100%;
 }
