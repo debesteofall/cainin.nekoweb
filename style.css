@@ -1,3 +1,7 @@
+::-webkit-scrollbar {
+    display: none;
+}
+
 body {
     display: flex;
     justify-content: center;
@@ -31,10 +35,6 @@ body {
     overflow-wrap: break-word;
     font-size: 30px;
     text-align: justify;
-}
-
-::-webkit-scrollbar {
-    display: none;
 }
 
 .cressi {
