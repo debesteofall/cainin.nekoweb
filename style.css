@@ -50,6 +50,11 @@ body {
 #dearda {
     width: 450px;
     z-index: 1;
+    transition: .5s ease;
+}
+
+.wrapper:has(.topleft:hover) #dearda {
+    opacity: 0.3;
 }
 
 #textbox {
@@ -79,7 +84,6 @@ body {
     overflow: scroll;
     text-align: justify;
     font-family: 'micro';
-
 }
 
 .topright {
